@@ -4,7 +4,7 @@ import AppSidebar from "@/components/dashboard/AppSidebar";
 
 export default function DashboardLayout({ children }: { children: ReactNode }) {
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="flex flex-col min-h-screen bg-[#F8FAFC]">
       <SiteHeader />
 
       <div className="flex flex-1">
