@@ -1,14 +1,14 @@
-import { DataTable } from "@/components/data-table"
-import data from "./data.json"
 import { Card } from "@/components/ui/card"
 import { CalendarCheck, CalendarDays, ClipboardCheck } from "lucide-react"
 import OverviewCard from "@/components/dashboard/OverviewCard"
+import MeetingQuickView from "@/components/dashboard/MeetingQuickView"
+import TasksQuickView from "@/components/dashboard/TasksQuickView"
 
 export default function DashboardPage() {
   return (
     <div className="flex flex-1 flex-col gap-2 py-4 md:gap-6 md:py-6 px-4 ">
-      <div className="flex-1 grid grid-cols-2">
-        <Card className="text-[#0F172A] p-6">
+      <div className="flex-1 grid grid-cols-2 gap-4 items-start">
+        <Card className="text-[#0F172A] p-6 h-fit">
           <p className="text-2xl font-bold">Quick Overview</p>
 
           <div className="grid grid-cols-3 gap-5">
@@ -57,9 +57,17 @@ export default function DashboardPage() {
           </div>
         </Card>
 
-        <div></div>
+        <div>
+          <MeetingQuickView />
+        </div>
+
+        <div>
+          <TasksQuickView />
+        </div>
+
+        
       </div>
-      <DataTable data={data} />
+      {/* <DataTable data={data} /> */}
     </div>
   )
 }
